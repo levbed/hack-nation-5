@@ -1,0 +1,13 @@
+# Local source data and generated extraction artifacts.
+VF_Hackathon_Dataset_India_Large.xlsx
+outputs/
+
+# Python local artifacts.
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Local environment files.
+.env
+.venv/
+venv/
